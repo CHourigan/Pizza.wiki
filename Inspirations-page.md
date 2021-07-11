@@ -18,3 +18,6 @@ https://www.youtube.com/watch?v=g7xeGpoCScs
 
 River City Girls:
 https://www.youtube.com/watch?v=FRYd3i3u6yI
+
+Capcom Beat Em Up Bundle:
+https://www.youtube.com/watch?v=YC-EiAypwns
