@@ -21,3 +21,9 @@ https://www.youtube.com/watch?v=FRYd3i3u6yI
 
 Capcom Beat Em Up Bundle:
 https://www.youtube.com/watch?v=YC-EiAypwns
+
+AVP:
+https://www.youtube.com/watch?v=4P5jo5ijhTM
+
+Scott Pilgrim:
+https://www.youtube.com/watch?v=dtW6SVHw57A
